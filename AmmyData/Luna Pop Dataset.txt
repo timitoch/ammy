@@ -1,0 +1,606 @@
+﻿================================
+🎹 POP FAMILY
+mainstream_pop
+1. The Weeknd - Blinding Lights
+2. The Weeknd - Starboy
+3. The Weeknd - Save Your Tears
+4. The Weeknd - Can't Feel My Face
+5. The Weeknd - The Hills
+6. The Weeknd - I Feel It Coming
+7. The Weeknd - Die For You
+8. The Weeknd - In Your Eyes
+9. The Weeknd - Call Out My Name
+10. The Weeknd - Take My Breath
+11. Dua Lipa - Don't Start Now
+12. Dua Lipa - Levitating
+13. Dua Lipa - New Rules
+14. Dua Lipa - Physical
+15. Dua Lipa - One Kiss
+16. Dua Lipa - Break My Heart
+17. Dua Lipa - Dance The Night
+18. Dua Lipa - Love Again
+19. Dua Lipa - Houdini
+20. Dua Lipa - Illusion
+21. Taylor Swift - Blank Space
+22. Taylor Swift - Shake It Off
+23. Taylor Swift - Cruel Summer
+24. Taylor Swift - Anti-Hero
+25. Taylor Swift - Style
+26. Taylor Swift - Love Story
+27. Taylor Swift - You Belong With Me
+28. Taylor Swift - Karma
+29. Taylor Swift - Bad Blood
+30. Taylor Swift - Wildest Dreams
+31. Ariana Grande - 7 rings
+32. Ariana Grande - thank u, next
+33. Ariana Grande - positions
+34. Ariana Grande - into you
+35. Ariana Grande - no tears left to cry
+36. Ariana Grande - God is a woman
+37. Ariana Grande - we can't be friends (wait for your love)
+38. Ariana Grande - Side To Side
+39. Ariana Grande - Dangerous Woman
+40. Ariana Grande - yes, and?
+41. Lady Gaga - Bad Romance
+42. Lady Gaga - Poker Face
+43. Lady Gaga - Just Dance
+44. Lady Gaga - Rain On Me
+45. Lady Gaga - Born This Way
+46. Lady Gaga - Alejandro
+47. Lady Gaga - Telephone
+48. Lady Gaga - Applause
+49. Lady Gaga - Stupid Love
+50. Lady Gaga - Paparazzi
+51. Billie Eilish - bad guy
+52. Billie Eilish - everything i wanted
+53. Billie Eilish - ocean eyes
+54. Billie Eilish - LUNCH
+55. Billie Eilish - Therefore I Am
+56. Billie Eilish - happier than ever
+57. Billie Eilish - BIRDS OF A FEATHER
+58. Billie Eilish - bury a friend
+59. Billie Eilish - idontwannabeyouanymore
+60. Billie Eilish - CHIHIRO
+61. Bruno Mars - Uptown Funk
+62. Bruno Mars - Locked Out of Heaven
+63. Bruno Mars - That's What I Like
+64. Bruno Mars - Just the Way You Are
+65. Bruno Mars - 24K Magic
+66. Bruno Mars - Treasure
+67. Bruno Mars - Grenade
+68. Bruno Mars - Leave The Door Open
+69. Bruno Mars - Finesse
+70. Bruno Mars - When I Was Your Man
+71. Katy Perry - Firework
+72. Katy Perry - Roar
+73. Katy Perry - Dark Horse
+74. Katy Perry - California Gurls
+75. Katy Perry - Teenage Dream
+76. Katy Perry - I Kissed A Girl
+77. Katy Perry - Hot N Cold
+78. Katy Perry - Last Friday Night (T.G.I.F.)
+79. Katy Perry - Wide Awake
+80. Katy Perry - E.T.
+81. Rihanna - Umbrella
+82. Rihanna - Diamonds
+83. Rihanna - We Found Love
+84. Rihanna - Only Girl (In The World)
+85. Rihanna - Don't Stop The Music
+86. Rihanna - Work
+87. Rihanna - S&M
+88. Rihanna - Disturbia
+89. Rihanna - Needed Me
+90. Rihanna - Love On The Brain
+91. Ed Sheeran - Shape of You
+92. Ed Sheeran - Perfect
+93. Ed Sheeran - Bad Habits
+94. Ed Sheeran - Thinking Out Loud
+95. Ed Sheeran - Photograph
+96. Ed Sheeran - Shivers
+97. Ed Sheeran - Castle on the Hill
+98. Ed Sheeran - Galway Girl
+99. Ed Sheeran - I Don't Care
+100. Ed Sheeran - Beautiful People
+101. Justin Bieber - Sorry
+102. Justin Bieber - Love Yourself
+103. Justin Bieber - Peaches
+104. Justin Bieber - What Do You Mean?
+105. Justin Bieber - Baby
+106. Justin Bieber - Stay
+107. Justin Bieber - Intentions
+108. Justin Bieber - Ghost
+109. Justin Bieber - Yummy
+110. Justin Bieber - Let Me Love You
+111. Harry Styles - As It Was
+112. Harry Styles - Watermelon Sugar
+113. Harry Styles - Sign of the Times
+114. Harry Styles - Adore You
+115. Harry Styles - Late Night Talking
+116. Harry Styles - Golden
+117. Harry Styles - Falling
+118. Harry Styles - Kiwi
+119. Harry Styles - Music For a Sushi Restaurant
+120. Harry Styles - Daylight
+121. Olivia Rodrigo - drivers license
+122. Olivia Rodrigo - good 4 u
+123. Olivia Rodrigo - deja vu
+124. Olivia Rodrigo - vampire
+125. Olivia Rodrigo - traitor
+126. Olivia Rodrigo - bad idea right?
+127. Olivia Rodrigo - get him back!
+128. Olivia Rodrigo - brutal
+129. Sabrina Carpenter - Espresso
+130. Sabrina Carpenter - Please Please Please
+131. Sabrina Carpenter - Feather
+132. Sabrina Carpenter - Nonsense
+133. Doja Cat - Say So
+134. Doja Cat - Kiss Me More
+135. Doja Cat - Woman
+136. Doja Cat - Need to Know
+137. Miley Cyrus - Flowers
+138. Miley Cyrus - Wrecking Ball
+139. Miley Cyrus - Party In The U.S.A.
+140. Miley Cyrus - Midnight Sky
+141. Post Malone - Circles
+142. Post Malone - Sunflower
+143. Post Malone - rockstar
+144. Post Malone - Better Now
+145. Maroon 5 - Sugar
+146. Maroon 5 - Girls Like You
+147. Maroon 5 - Moves Like Jagger
+148. Maroon 5 - Payphone
+149. Charlie Puth - Attention
+150. Charlie Puth - We Don't Talk Anymore
+k_pop
+1. BTS - Dynamite
+2. BTS - Butter
+3. BTS - Boy With Luv
+4. BTS - Blood Sweat & Tears
+5. BTS - Fake Love
+6. BTS - DNA
+7. BTS - MIC Drop
+8. BTS - IDOL
+9. BTS - Spring Day
+10. BTS - FIRE
+11. BTS - ON
+12. BTS - Black Swan
+13. BTS - Permission to Dance
+14. BTS - Run BTS
+15. BTS - Not Today
+16. BLACKPINK - How You Like That
+17. BLACKPINK - DDU-DU DDU-DU
+18. BLACKPINK - Kill This Love
+19. BLACKPINK - Pink Venom
+20. BLACKPINK - Shut Down
+21. BLACKPINK - BOOMBAYAH
+22. BLACKPINK - As If It's Your Last
+23. BLACKPINK - Lovesick Girls
+24. BLACKPINK - Playing With Fire
+25. BLACKPINK - Whistle
+26. BLACKPINK - Ice Cream
+27. BLACKPINK - Typa Girl
+28. BLACKPINK - Pretty Savage
+29. BLACKPINK - Don't Know What To Do
+30. BLACKPINK - Crazy Over You
+31. Stray Kids - God's Menu
+32. Stray Kids - MANIAC
+33. Stray Kids - S-Class
+34. Stray Kids - Thunderous
+35. Stray Kids - Back Door
+36. Stray Kids - LALALALA
+37. Stray Kids - MIROH
+38. Stray Kids - CASE 143
+39. Stray Kids - VENOM
+40. Stray Kids - Chk Chk Boom
+41. TWICE - FANCY
+42. TWICE - Feel Special
+43. TWICE - What is Love?
+44. TWICE - The Feels
+45. TWICE - TT
+46. TWICE - I CAN'T STOP ME
+47. TWICE - LIKEY
+48. TWICE - CHEER UP
+49. TWICE - YES or YES
+50. TWICE - Talk that Talk
+51. EXO - Love Shot
+52. EXO - Monster
+53. EXO - Call Me Baby
+54. EXO - Ko Ko Bop
+55. EXO - Growl
+56. EXO - Tempo
+57. EXO - Overdose
+58. EXO - Obsession
+59. EXO - Cream Soda
+60. EXO - Lotto
+61. Red Velvet - Psycho
+62. Red Velvet - Bad Boy
+63. Red Velvet - Peek-A-Boo
+64. Red Velvet - Red Flavor
+65. Red Velvet - Russian Roulette
+66. Red Velvet - Feel My Rhythm
+67. Red Velvet - Chill Kill
+68. Red Velvet - Zimzalabim
+69. Red Velvet - Dumb Dumb
+70. Red Velvet - Cosmic
+71. aespa - Next Level
+72. aespa - Savage
+73. aespa - Supernova
+74. aespa - Drama
+75. aespa - Black Mamba
+76. aespa - Girls
+77. aespa - Spicy
+78. aespa - Illusion
+79. aespa - Armageddon
+80. aespa - Hold On Tight
+81. NewJeans - OMG
+82. NewJeans - Super Shy
+83. NewJeans - Ditto
+84. NewJeans - Hype Boy
+85. NewJeans - Attention
+86. NewJeans - ETA
+87. NewJeans - Cool With You
+88. NewJeans - Cookie
+89. NewJeans - New Jeans
+90. NewJeans - How Sweet
+91. SEVENTEEN - HOT
+92. SEVENTEEN - Super
+93. SEVENTEEN - Don't Wanna Cry
+94. SEVENTEEN - VERY NICE
+95. SEVENTEEN - Left & Right
+96. SEVENTEEN - Rock with you
+97. SEVENTEEN - CLAP
+98. SEVENTEEN - God of Music
+99. SEVENTEEN - MAESTRO
+100. SEVENTEEN - Darl+ing
+101. ITZY - WANNABE
+102. ITZY - DALLA DALLA
+103. ITZY - Not Shy
+104. ITZY - LOCO
+105. ITZY - SNEAKERS
+106. ITZY - In the morning
+107. ITZY - CAKE
+108. ITZY - UNTOUCHABLE
+109. ITZY - ICY
+110. ITZY - Cheshire
+111. TXT - 0X1=LOVESONG (I Know I Love You)
+112. TXT - Sugar Rush Ride
+113. TXT - Blue Hour
+114. TXT - Crown
+115. TXT - Run Away
+116. TXT - Good Boy Gone Bad
+117. TXT - Chasing That Feeling
+118. TXT - Anti-Romantic
+119. TXT - Deja Vu
+120. TXT - LO$ER=LO♡ER
+121. ENHYPEN - Drunk-Dazed
+122. ENHYPEN - Fever
+123. ENHYPEN - Bite Me
+124. ENHYPEN - Polaroid Love
+125. ENHYPEN - Given-Taken
+126. ENHYPEN - Sweet Venom
+127. ENHYPEN - Pass The Mic
+128. ENHYPEN - Fatal Trouble
+129. BIGBANG - BANG BANG BANG
+130. BIGBANG - FANTASTIC BABY
+131. BIGBANG - LOSER
+132. BIGBANG - Haru Haru
+133. LE SSERAFIM - ANTIFRAGILE
+134. LE SSERAFIM - FEARLESS
+135. LE SSERAFIM - UNFORGIVEN
+136. LE SSERAFIM - Perfect Night
+137. LE SSERAFIM - EASY
+138. IVE - LOVE DIVE
+139. IVE - After LIKE
+140. IVE - ELEVEN
+141. IVE - I AM
+142. IVE - Baddie
+143. (G)I-DLE - TOMBOY
+144. (G)I-DLE - Nxde
+145. (G)I-DLE - Queencard
+146. (G)I-DLE - Super Lady
+147. NCT 127 - Kick It
+148. NCT DREAM - Hot Sauce
+149. ATEEZ - BOUNCY (K-HOT CHILLI PEPPERS)
+150. ATEEZ - WONDERLAND
+indie_pop
+1. Clairo - Pretty Girl
+2. Clairo - Sofia
+3. Clairo - Flaming Hot Cheetos
+4. Clairo - Bags
+5. Clairo - Bubble Gum
+6. Clairo - Amoeba
+7. Clairo - 4EVER
+8. Clairo - Juna
+9. Clairo - Sexy to Someone
+10. Clairo - Softly
+11. Mac DeMarco - Chamber of Reflection
+12. Mac DeMarco - Freaking Out the Neighborhood
+13. Mac DeMarco - My Kind of Woman
+14. Mac DeMarco - Salad Days
+15. Mac DeMarco - Viceroy
+16. Mac DeMarco - Heart to Heart
+17. Mac DeMarco - For the First Time
+18. Mac DeMarco - On the Level
+19. Mac DeMarco - Blue Boy
+20. Mac DeMarco - Let Her Go
+21. Beach House - Space Song
+22. Beach House - Myth
+23. Beach House - Silver Soul
+24. Beach House - Lazuli
+25. Beach House - Zebra
+26. Beach House - Sparks
+27. Beach House - Take Care
+28. Beach House - Master of None
+29. Beach House - Cherry
+30. Beach House - Lemon Glow
+31. Wallows - Are You Bored Yet?
+32. Wallows - Remember When
+33. Wallows - Pictures of Girls
+34. Wallows - Pleaser
+35. Wallows - These Days
+36. Wallows - Scrawny
+37. Wallows - OK
+38. Wallows - Nobody Gets Me (Like You)
+39. Wallows - Sun Tan
+40. Wallows - Calling After Me
+41. girl in red - we fell in love in october
+42. girl in red - i wanna be your girlfriend
+43. girl in red - girls
+44. girl in red - bad idea!
+45. girl in red - dead girl in the pool.
+46. girl in red - Serotonin
+47. girl in red - midnight love
+48. girl in red - summer depression
+49. girl in red - watch you sleep.
+50. girl in red - rue
+51. Rex Orange County - Best Friend
+52. Rex Orange County - Loving Is Easy
+53. Rex Orange County - Sunflower
+54. Rex Orange County - Pluto Projector
+55. Rex Orange County - Corduroy Dreams
+56. Rex Orange County - Untitled
+57. Rex Orange County - Television / So Far So Good
+58. Rex Orange County - 10/10
+59. Rex Orange County - THE SHADE
+60. Rex Orange County - KEEP IT UP
+61. Dayglow - Can I Call You Tonight?
+62. Dayglow - Hot Rod
+63. Dayglow - Listerine
+64. Dayglow - Close To You
+65. Dayglow - Run The World!!!
+66. Boy Pablo - Dance, Baby!
+67. Boy Pablo - Everytime
+68. Boy Pablo - Losing You
+69. Boy Pablo - Sick Feeling
+70. Boy Pablo - Feeling Lonely
+71. beabadoobee - Coffee
+72. beabadoobee - Care
+73. beabadoobee - the perfect pair
+74. beabadoobee - Glue Song
+75. beabadoobee - Talk
+76. beabadoobee - She Plays Bass
+77. beabadoobee - Tired
+78. beabadoobee - Dance with Me
+79. beabadoobee - Worth It
+80. beabadoobee - Take A Bite
+81. TV Girl - Lovers Rock
+82. TV Girl - Not Allowed
+83. TV Girl - Cigarettes out the Window
+84. TV Girl - Blue Hair
+85. TV Girl - Birds Dont Sing
+86. TV Girl - The Blonde
+87. TV Girl - Safeword
+88. TV Girl - Pantyhose
+89. TV Girl - Taking What's Not Yours
+90. TV Girl - It Evaporates
+91. Mitski - Washing Machine Heart
+92. Mitski - Nobody
+93. Mitski - My Love Mine All Mine
+94. Mitski - First Love / Late Spring
+95. Mitski - Me and My Husband
+96. Mitski - I Bet on Losing Dogs
+97. Mitski - Francis Forever
+98. Mitski - Liquid Smooth
+99. Mitski - A Pearl
+100. Mitski - Pink in the Night
+101. Men I Trust - Show Me How
+102. Men I Trust - Tailwhip
+103. Men I Trust - Numb
+104. Men I Trust - Lauren
+105. Men I Trust - Seven
+106. Men I Trust - Treehouse
+107. Men I Trust - Sugar
+108. Men I Trust - Days Go By
+109. Men I Trust - I Hope to Be Around
+110. Men I Trust - Break for Lovers
+111. Alvvays - Archie, Marry Me
+112. Alvvays - Dreams Tonite
+113. Alvvays - In Undertow
+114. Alvvays - Adult Diversion
+115. Alvvays - Pharmacist
+116. Alvvays - Not My Baby
+117. Alvvays - Next of Kin
+118. Alvvays - Belinda Says
+119. Alvvays - Easy On Your Own?
+120. Alvvays - Party Police
+121. Faye Webster - Kingston
+122. Faye Webster - Right Side of My Neck
+123. Faye Webster - In a Good Way
+124. Faye Webster - I Know You
+125. Faye Webster - Better Distractions
+126. Faye Webster - Room Temperature
+127. Faye Webster - Cheers
+128. Faye Webster - Jonny
+129. Faye Webster - Lego Ring
+130. Faye Webster - But Not Kiss
+131. Cuco - Lover Is a Day
+132. Cuco - Bossa No Sé
+133. Cuco - Sunnyside
+134. Cuco - Amor de Siempre
+135. Cuco - Hydrocodone
+136. Gus Dapperton - Prune, You Talk Funny
+137. Gus Dapperton - I'm Just Snacking
+138. Gus Dapperton - Post Humorous
+139. Gus Dapperton - First Aid
+140. Gus Dapperton - My Favorite Fish
+141. Phantogram - Black Out Days
+142. MGMT - Kids
+143. Foster The People - Pumped Up Kicks
+144. The xx - Intro
+145. Declan McKenna - Brazil
+146. Declan McKenna - The Kids Don't Wanna Come Home
+147. Japanese Breakfast - Be Sweet
+148. Japanese Breakfast - Road Head
+149. Tame Impala - The Less I Know The Better
+150. Tame Impala - Borderline
+hyperpop
+1. 100 gecs - money machine
+2. 100 gecs - stupid horse
+3. 100 gecs - hand crushed by a mallet
+4. 100 gecs - ringtone (Remix)
+5. 100 gecs - 800 db cloud
+6. 100 gecs - mememe
+7. 100 gecs - Doritos & Fritos
+8. 100 gecs - Hollywood Baby
+9. 100 gecs - xXXi_wud_nvrst0p_ÜXXx
+10. 100 gecs - dumbest girl alive
+11. 100 gecs - toothless
+12. 100 gecs - gec 2 Ü
+13. 100 gecs - 745 sticky
+14. 100 gecs - I Got My Tooth Removed
+15. 100 gecs - bloodstains
+16. Charli XCX - Vroom Vroom
+17. Charli XCX - Boys
+18. Charli XCX - Track 10
+19. Charli XCX - Unlock It
+20. Charli XCX - Focus
+21. Charli XCX - No Angel
+22. Charli XCX - claws
+23. Charli XCX - forever
+24. Charli XCX - visions
+25. Charli XCX - anthems
+26. Charli XCX - pink diamond
+27. Charli XCX - 365
+28. Charli XCX - Von dutch
+29. Charli XCX - 360
+30. Charli XCX - Guess
+31. SOPHIE - Immaterial
+32. SOPHIE - BIPP
+33. SOPHIE - LEMONADE
+34. SOPHIE - Faceshopping
+35. SOPHIE - Ponyboy
+36. SOPHIE - It's Okay to Cry
+37. SOPHIE - HARD
+38. SOPHIE - JUST LIKE WE NEVER SAID GOODBYE
+39. SOPHIE - VYZEE
+40. SOPHIE - MSMSMSM
+41. SOPHIE - L.O.V.E.
+42. SOPHIE - Pretending
+43. SOPHIE - Is It Cold In The Water?
+44. SOPHIE - Infatuation
+45. SOPHIE - Whole New World/Pretend World
+46. glaive - astrid
+47. glaive - dnd
+48. glaive - cloak n dagger
+49. glaive - 1984
+50. glaive - prick
+51. glaive - ick
+52. glaive - bastard
+53. glaive - touché
+54. glaive - heather
+55. glaive - eyes sore
+56. ericdoa - fck girlz
+57. ericdoa - movinglikeazombie
+58. ericdoa - fantasy
+59. ericdoa - sadlycannotclaim
+60. ericdoa - 2008
+61. ericdoa - fool4love
+62. ericdoa - cheap liquor
+63. ericdoa - thekiddthatdid
+64. ericdoa - do as i say
+65. ericdoa - victim
+66. Dorian Electra - Flamboyant
+67. Dorian Electra - Career Boy
+68. Dorian Electra - Man To Man
+69. Dorian Electra - Daddy Like
+70. Dorian Electra - Guyliner
+71. Dorian Electra - Edgelord
+72. Dorian Electra - My Agenda
+73. Dorian Electra - Ram It Down
+74. Dorian Electra - F The World
+75. Dorian Electra - Freak Mode
+76. A.G. Cook - Beautiful
+77. A.G. Cook - Superstar
+78. A.G. Cook - Keri Baby
+79. A.G. Cook - Silver
+80. A.G. Cook - Lifeline
+81. A.G. Cook - Apple
+82. A.G. Cook - Xxoplex
+83. A.G. Cook - Oh Yeah
+84. A.G. Cook - Jumper
+85. A.G. Cook - Britpop
+86. brakence - dropout
+87. brakence - fwb
+88. brakence - rosier/punk2
+89. brakence - sauceintherough
+90. brakence - cbd
+91. brakence - argyle
+92. brakence - venus fly trap
+93. brakence - caffeine
+94. brakence - 5g
+95. brakence - teeth
+96. midwxst - trying
+97. midwxst - care
+98. midwxst - riddle
+99. midwxst - made it back
+100. midwxst - star
+101. midwxst - clear my mind
+102. midwxst - all talk
+103. midwxst - let it go
+104. midwxst - ruthless
+105. midwxst - 223's
+106. Slayyyter - Mine
+107. Slayyyter - Daddy AF
+108. Slayyyter - BFF
+109. Slayyyter - Troubled Paradise
+110. Slayyyter - Stupid Boy
+111. Slayyyter - Miss Belladonna
+112. Slayyyter - Candy
+113. Slayyyter - Alone
+114. Slayyyter - Out Of Time
+115. Slayyyter - E-Boy
+116. Hannah Diamond - Hi
+117. Hannah Diamond - Every Night
+118. Hannah Diamond - Pink and Blue
+119. Hannah Diamond - Attachment
+120. Hannah Diamond - Fade Away
+121. Hannah Diamond - True
+122. Hannah Diamond - Invisible
+123. Hannah Diamond - Make Believe
+124. Hannah Diamond - Love Goes On
+125. Hannah Diamond - Never Again
+126. Jane Remover - your clothes
+127. Jane Remover - search result
+128. Jane Remover - movies for guys
+129. Jane Remover - census designated
+130. Jane Remover - lips
+131. Jane Remover - royal blue walls
+132. Jane Remover - contingency song
+133. Jane Remover - back seat girl
+134. Jane Remover - star power
+135. Jane Remover - pretend
+136. underscores - Spoiled little brat
+137. underscores - Second hand embarrassment
+138. underscores - Bozo bozo bozo
+139. underscores - Everybody's dead!
+140. underscores - Gunk
+141. Danny L Harle - Broken Flowers
+142. Danny L Harle - Super Natural
+143. Danny L Harle - 1UL
+144. daine - boys wanna txt
+145. daine - angel numbers
+146. kmoe - 2266
+147. kmoe - lovesick
+148. food house - thos moser
+149. food house - ride
+150. Rebecca Black - Friday (Remix)

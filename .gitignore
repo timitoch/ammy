@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+.env
+
+# Logs
+logs/
+*.log
+
+# Database
+luna_music.db
+*.db
+*.sqlite3
+
+# Large Data & Models
+data/features.parquet
+models/*.pth
+models/*.pt
+
+# Audio & Temporary Media
+temp_audio/
+tmp_audio/
+temp_finetune/
+*.wav
+*.mp4
+*.mp3
+*.part
+
+# UI / Node
+node_modules/
+dist/
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini

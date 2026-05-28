@@ -1,0 +1,455 @@
+﻿=====================================
+🎷 JAZZ FAMILY
+classic_jazz
+1. Miles Davis - So What
+2. Miles Davis - Blue in Green
+3. Miles Davis - All Blues
+4. Miles Davis - Freddie Freeloader
+5. Miles Davis - Stella by Starlight
+6. Miles Davis - Round Midnight
+7. Miles Davis - Someday My Prince Will Come
+8. Miles Davis - My Funny Valentine
+9. Miles Davis - It Never Entered My Mind
+10. Miles Davis - Milestones
+11. John Coltrane - Giant Steps
+12. John Coltrane - My Favorite Things
+13. John Coltrane - Naima
+14. John Coltrane - Blue Train
+15. John Coltrane - Equinox
+16. John Coltrane - In a Sentimental Mood (with Duke Ellington)
+17. John Coltrane - A Love Supreme, Pt. 1: Acknowledgment
+18. John Coltrane - Central Park West
+19. John Coltrane - Moment's Notice
+20. John Coltrane - Bessie's Blues
+21. Dave Brubeck - Take Five
+22. Dave Brubeck - Blue Rondo à la Turk
+23. Dave Brubeck - Unsquare Dance
+24. Dave Brubeck - It's a Raggy Waltz
+25. Dave Brubeck - Kathy's Waltz
+26. Bill Evans - Waltz for Debby
+27. Bill Evans - Alice in Wonderland
+28. Bill Evans - Autumn Leaves
+29. Bill Evans - My Foolish Heart
+30. Bill Evans - Peace Piece
+31. Bill Evans - Nardis
+32. Bill Evans - Someday My Prince Will Come
+33. Bill Evans - Spring Is Here
+34. Bill Evans - Polka Dots and Moonbeams
+35. Bill Evans - Time Remembered
+36. Charlie Parker - Ornithology
+37. Charlie Parker - Yardbird Suite
+38. Charlie Parker - Now's The Time
+39. Charlie Parker - Confirmation
+40. Charlie Parker - Ko-Ko
+41. Charlie Parker - Donna Lee
+42. Charlie Parker - Moose the Mooche
+43. Charlie Parker - Scrapple from the Apple
+44. Charlie Parker - Billie's Bounce
+45. Charlie Parker - Anthropology
+46. Thelonious Monk - 'Round Midnight
+47. Thelonious Monk - Straight, No Chaser
+48. Thelonious Monk - Blue Monk
+49. Thelonious Monk - Ruby, My Dear
+50. Thelonious Monk - Well, You Needn't
+51. Thelonious Monk - Epistrophy
+52. Thelonious Monk - Misterioso
+53. Thelonious Monk - Bemsha Swing
+54. Thelonious Monk - In Walked Bud
+55. Thelonious Monk - Rhythm-A-Ning
+56. Charles Mingus - Moanin'
+57. Charles Mingus - Goodbye Pork Pie Hat
+58. Charles Mingus - Haitian Fight Song
+59. Charles Mingus - Better Get Hit In Your Soul
+60. Charles Mingus - Fables of Faubus
+61. Charles Mingus - Pithecanthropus Erectus
+62. Charles Mingus - II B.S.
+63. Charles Mingus - Tijuana Gift Shop
+64. Charles Mingus - Boogie Stop Shuffle
+65. Charles Mingus - Self-Portrait in Three Colors
+66. Duke Ellington - Take the "A" Train
+67. Duke Ellington - In a Sentimental Mood
+68. Duke Ellington - It Don't Mean a Thing (If It Ain't Got That Swing)
+69. Duke Ellington - Mood Indigo
+70. Duke Ellington - Caravan
+71. Duke Ellington - Prelude to a Kiss
+72. Duke Ellington - Satin Doll
+73. Duke Ellington - Sophisticated Lady
+74. Duke Ellington - C Jam Blues
+75. Duke Ellington - Fleurette Africaine
+76. Louis Armstrong - What a Wonderful World
+77. Louis Armstrong - La Vie En Rose
+78. Louis Armstrong - Hello, Dolly!
+79. Louis Armstrong - Dream a Little Dream of Me
+80. Louis Armstrong - Mack the Knife
+81. Louis Armstrong - When the Saints Go Marching In
+82. Louis Armstrong - Summertime (with Ella Fitzgerald)
+83. Louis Armstrong - Cheek to Cheek (with Ella Fitzgerald)
+84. Louis Armstrong - A Kiss to Build a Dream On
+85. Louis Armstrong - St. Louis Blues
+86. Ella Fitzgerald - Mack the Knife
+87. Ella Fitzgerald - Cry Me a River
+88. Ella Fitzgerald - Misty
+89. Ella Fitzgerald - Lullaby of Birdland
+90. Ella Fitzgerald - Night and Day
+91. Ella Fitzgerald - How High the Moon
+92. Ella Fitzgerald - Blue Moon
+93. Ella Fitzgerald - The Lady Is a Tramp
+94. Ella Fitzgerald - Let's Do It (Let's Fall in Love)
+95. Ella Fitzgerald - Autumn in New York
+96. Billie Holiday - Strange Fruit
+97. Billie Holiday - All of Me
+98. Billie Holiday - I'll Be Seeing You
+99. Billie Holiday - Solitude
+100. Billie Holiday - God Bless the Child
+101. Billie Holiday - Gloomy Sunday
+102. Billie Holiday - Blue Moon
+103. Billie Holiday - Lady Sings the Blues
+104. Billie Holiday - Good Morning Heartache
+105. Billie Holiday - I Cover the Waterfront
+106. Chet Baker - My Funny Valentine
+107. Chet Baker - I Fall in Love Too Easily
+108. Chet Baker - It's Always You
+109. Chet Baker - But Not for Me
+110. Chet Baker - Let's Get Lost
+111. Chet Baker - Time After Time
+112. Chet Baker - Everything Happens to Me
+113. Chet Baker - There Will Never Be Another You
+114. Chet Baker - That Old Feeling
+115. Chet Baker - You Don't Know What Love Is
+116. Stan Getz & João Gilberto - The Girl from Ipanema
+117. Stan Getz & João Gilberto - Corcovado (Quiet Nights of Quiet Stars)
+118. Stan Getz & João Gilberto - Desafinado
+119. Stan Getz - O Grande Amor
+120. Stan Getz - Manhã De Carnaval
+121. Dizzy Gillespie - A Night in Tunisia
+122. Dizzy Gillespie - Salt Peanuts
+123. Dizzy Gillespie - Manteca
+124. Dizzy Gillespie - Groovin' High
+125. Dizzy Gillespie - Con Alma
+126. Art Blakey & The Jazz Messengers - Moanin'
+127. Art Blakey & The Jazz Messengers - Dat Dere
+128. Art Blakey & The Jazz Messengers - Blues March
+129. Art Blakey & The Jazz Messengers - Are You Real
+130. Art Blakey & The Jazz Messengers - A Night in Tunisia
+131. Cannonball Adderley - Autumn Leaves
+132. Cannonball Adderley - Mercy, Mercy, Mercy
+133. Cannonball Adderley - Somethin' Else
+134. Cannonball Adderley - Work Song
+135. Cannonball Adderley - Love for Sale
+136. Sonny Rollins - St. Thomas
+137. Sonny Rollins - Moritat
+138. Sonny Rollins - Alfie's Theme
+139. Sonny Rollins - Tenor Madness
+140. Sonny Rollins - Pent-Up House
+141. Nina Simone - Feeling Good
+142. Nina Simone - I Put a Spell on You
+143. Nina Simone - Sinnerman
+144. Nina Simone - My Baby Just Cares for Me
+145. Nina Simone - Love Me or Leave Me
+146. Nina Simone - Ne Me Quitte Pas
+147. Nina Simone - Don't Let Me Be Misunderstood
+148. Nina Simone - Mississippi Goddam
+149. Nina Simone - Four Women
+150. Nina Simone - Wild Is the Wind
+smooth_jazz
+1. Kenny G - Songbird
+2. Kenny G - Silhouette
+3. Kenny G - Forever in Love
+4. Kenny G - The Moment
+5. Kenny G - Loving You
+6. Kenny G - Going Home
+7. Kenny G - Sentimental
+8. Kenny G - Morning
+9. Kenny G - Heart and Soul
+10. Kenny G - By the Time This Night Is Over
+11. Kenny G - Havana
+12. Kenny G - End of the Night
+13. Kenny G - My Heart Will Go On (Instrumental)
+14. Kenny G - Theme from Dying Young
+15. Kenny G - Tradewinds
+16. George Benson - Breezin'
+17. George Benson - Give Me the Night
+18. George Benson - On Broadway
+19. George Benson - Nothing's Gonna Change My Love for You
+20. George Benson - This Masquerade
+21. George Benson - Turn Your Love Around
+22. George Benson - In Your Eyes
+23. George Benson - Lady Love Me (One More Time)
+24. George Benson - Love X Love
+25. George Benson - Nature Boy
+26. George Benson - White Rabbit
+27. George Benson - 20/20
+28. George Benson - Shiver
+29. George Benson - Beyond The Sea
+30. George Benson - Affirmation
+31. Grover Washington Jr. - Just the Two of Us
+32. Grover Washington Jr. - Mister Magic
+33. Grover Washington Jr. - Winelight
+34. Grover Washington Jr. - Let It Flow
+35. Grover Washington Jr. - Make Me a Memory
+36. Grover Washington Jr. - East River Drive
+37. Grover Washington Jr. - Inner City Blues
+38. Grover Washington Jr. - Jamming
+39. Grover Washington Jr. - Soulful Strut
+40. Grover Washington Jr. - The Best Is Yet to Come
+41. Sade - Smooth Operator
+42. Sade - No Ordinary Love
+43. Sade - By Your Side
+44. Sade - Your Love Is King
+45. Sade - The Sweetest Taboo
+46. Sade - Is It a Crime
+47. Sade - Kiss of Life
+48. Sade - Paradise
+49. Sade - Cherish the Day
+50. Sade - King of Sorrow
+51. Boney James - Sweet Thing
+52. Boney James - Butter
+53. Boney James - Contact
+54. Boney James - Grazin' in the Grass
+55. Boney James - After the Rain
+56. Boney James - Into the Blue
+57. Boney James - Ride
+58. Boney James - Solid
+59. Boney James - Grand Central
+60. Boney James - Up All Night
+61. Dave Koz - You Make Me Smile
+62. Dave Koz - Castle of Dreams
+63. Dave Koz - Faces of the Heart
+64. Dave Koz - Together Again
+65. Dave Koz - Awakenings
+66. Dave Koz - Honey-Dipped
+67. Dave Koz - The Dance
+68. Dave Koz - Let It Free
+69. Dave Koz - Careless Whisper
+70. Dave Koz - I Believe
+71. Bob James - Angela (Theme from Taxi)
+72. Bob James - Westchester Lady
+73. Bob James - Nautilus
+74. Bob James - Maputo (with David Sanborn)
+75. Bob James - Touchdown
+76. Bob James - Take Me to the Mardi Gras
+77. Bob James - Macumba
+78. Bob James - Sign of the Times
+79. Bob James - Shamboozie
+80. Bob James - Kari
+81. Fourplay - Bali Run
+82. Fourplay - 101 Eastbound
+83. Fourplay - After the Dance
+84. Fourplay - Between the Sheets
+85. Fourplay - Max-O-Man
+86. Fourplay - Chant
+87. Fourplay - Play Lady Play
+88. Fourplay - Elixir
+89. Fourplay - Let's Make Love
+90. Fourplay - Snowbound
+91. Earl Klugh - Dance with Me
+92. Earl Klugh - Living Inside Your Love
+93. Earl Klugh - Heart String
+94. Earl Klugh - Doc
+95. Earl Klugh - Midnight in San Juan
+96. Earl Klugh - Wishful Thinking
+97. Earl Klugh - Cabo Frio
+98. Earl Klugh - For the Love of You
+99. Earl Klugh - Calypso Getaway
+100. Earl Klugh - Dr. Macumba
+101. Spyro Gyra - Morning Dance
+102. Spyro Gyra - Shaker Song
+103. Spyro Gyra - Catching the Sun
+104. Spyro Gyra - Old San Juan
+105. Spyro Gyra - Del Corazon
+106. Spyro Gyra - Cafe Amore
+107. Spyro Gyra - You Can Count On Me
+108. Spyro Gyra - In My Pocket
+109. Spyro Gyra - Fast Forward
+110. Spyro Gyra - Point of View
+111. Peter White - Bueno Funk
+112. Peter White - Promenade
+113. Peter White - San Diego
+114. Peter White - Midnight in Manhattan
+115. Peter White - Here We Go
+116. Peter White - Smile
+117. Peter White - Venice Beach
+118. Peter White - Confidential
+119. Peter White - Turn It Out
+120. Peter White - Perfect Moment
+121. Richard Elliot - Here and Now
+122. Richard Elliot - On the Town
+123. Richard Elliot - Crush
+124. Richard Elliot - Secret Love
+125. Richard Elliot - Chill Factor
+126. Richard Elliot - City Speak
+127. Richard Elliot - In the Groove
+128. Richard Elliot - When a Man Loves a Woman
+129. Richard Elliot - Deep Touch
+130. Richard Elliot - Smooth Breeze
+131. Chuck Mangione - Feels So Good
+132. Chuck Mangione - Children of Sanchez
+133. Chuck Mangione - Give It All You Got
+134. Chuck Mangione - Bellavia
+135. Chuck Mangione - Land of Make Believe
+136. Chuck Mangione - Chase the Clouds Away
+137. Chuck Mangione - Fun and Games
+138. Chuck Mangione - Main Squeeze
+139. Chuck Mangione - Once Upon a Love Time
+140. Chuck Mangione - Please Follow Me
+141. Najee - Tokyo Blue
+142. Najee - Betcha Don't Know
+143. Najee - Sweet Love
+144. Najee - I'll Be Good to You
+145. Najee - Falling in Love
+146. Norman Brown - That's the Way Love Goes
+147. Norman Brown - After the Storm
+148. Norman Brown - Up'n at 'Em
+149. Norman Brown - Better Days Ahead
+150. Norman Brown - Just Chillin'
+jazz_fusion
+1. Snarky Puppy - Lingus
+2. Snarky Puppy - Shofukan
+3. Snarky Puppy - What About Me?
+4. Snarky Puppy - Binky
+5. Snarky Puppy - Quarter Master
+6. Snarky Puppy - Sleeper
+7. Snarky Puppy - Tarova
+8. Snarky Puppy - Xavi
+9. Snarky Puppy - Thing of Gold
+10. Snarky Puppy - Outlier
+11. Snarky Puppy - GØ
+12. Snarky Puppy - Chonks
+13. Snarky Puppy - Bad Kids to the Back
+14. Snarky Puppy - Grown Folks
+15. Snarky Puppy - Bent Nails
+16. Herbie Hancock - Chameleon
+17. Herbie Hancock - Watermelon Man
+18. Herbie Hancock - Cantaloupe Island
+19. Herbie Hancock - Rockit
+20. Herbie Hancock - Actual Proof
+21. Herbie Hancock - Sly
+22. Herbie Hancock - Butterfly
+23. Herbie Hancock - Hang Up Your Hang Ups
+24. Herbie Hancock - Spider
+25. Herbie Hancock - Palm Grease
+26. Herbie Hancock - Thrust
+27. Herbie Hancock - Vein Melter
+28. Herbie Hancock - Maiden Voyage (Fusion versions)
+29. Herbie Hancock - I Thought It Was You
+30. Herbie Hancock - Hidden Shadows
+31. Weather Report - Birdland
+32. Weather Report - Teen Town
+33. Weather Report - A Remark You Made
+34. Weather Report - Black Market
+35. Weather Report - Heavy Weather
+36. Weather Report - Palladium
+37. Weather Report - Havona
+38. Weather Report - River People
+39. Weather Report - Port of Entry
+40. Weather Report - Elegant People
+41. Return To Forever - Spain
+42. Return To Forever - Romantic Warrior
+43. Return To Forever - Sorceress
+44. Return To Forever - Medieval Overture
+45. Return To Forever - The Magician
+46. Return To Forever - Captain Señor Mouse
+47. Return To Forever - 500 Miles High
+48. Return To Forever - Duel of the Jester and the Tyrant
+49. Return To Forever - Majestic Dance
+50. Return To Forever - Vulcan Worlds
+51. Mahavishnu Orchestra - Meeting of the Spirits
+52. Mahavishnu Orchestra - Birds of Fire
+53. Mahavishnu Orchestra - The Dance of Maya
+54. Mahavishnu Orchestra - Dawn
+55. Mahavishnu Orchestra - Vital Transformation
+56. Mahavishnu Orchestra - Miles Beyond
+57. Mahavishnu Orchestra - Resolution
+58. Mahavishnu Orchestra - Celestial Terrestrial Commuters
+59. Mahavishnu Orchestra - Hope
+60. Mahavishnu Orchestra - One Word
+61. Casiopea - Asayake
+62. Casiopea - Midnight Rendezvous
+63. Casiopea - Domino Line
+64. Casiopea - Galactic Funk
+65. Casiopea - Space Road
+66. Casiopea - Black Joke
+67. Casiopea - Eyes of the Mind
+68. Casiopea - Halle
+69. Casiopea - Looking Up
+70. Casiopea - Dazzling
+71. Casiopea - Swear
+72. Casiopea - Misty Lady
+73. Casiopea - Fightman
+74. Casiopea - Take Me
+75. Casiopea - Time Limit
+76. T-Square - Truth
+77. T-Square - Omens of Love
+78. T-Square - It's Magic
+79. T-Square - Megalith
+80. T-Square - Takarajima
+81. T-Square - Control
+82. T-Square - Prime
+83. T-Square - Faces
+84. T-Square - Forgotten Saga
+85. T-Square - Magic
+86. Jaco Pastorius - The Chicken
+87. Jaco Pastorius - Come On, Come Over
+88. Jaco Pastorius - Portrait of Tracy
+89. Jaco Pastorius - Continuum
+90. Jaco Pastorius - Opus Pocus
+91. Jaco Pastorius - Donna Lee
+92. Jaco Pastorius - Havona
+93. Jaco Pastorius - Used to Be a Cha-Cha
+94. Jaco Pastorius - Liberty City
+95. Jaco Pastorius - Three Views of a Secret
+96. Brecker Brothers - Some Skunk Funk
+97. Brecker Brothers - Sponge
+98. Brecker Brothers - East River
+99. Brecker Brothers - Inside Out
+100. Brecker Brothers - Straphangin'
+101. Brecker Brothers - Not Ethiopia
+102. Brecker Brothers - Above & Below
+103. Brecker Brothers - Song for Barry
+104. Brecker Brothers - Spherical
+105. Brecker Brothers - African Skies
+106. Chick Corea Elektric Band - Got a Match?
+107. Chick Corea Elektric Band - Rumble
+108. Chick Corea Elektric Band - Elektric City
+109. Chick Corea Elektric Band - Light Years
+110. Chick Corea Elektric Band - Time Track
+111. Chick Corea Elektric Band - Inside Out
+112. Chick Corea Elektric Band - Tale of Daring
+113. Chick Corea Elektric Band - Silver Temple
+114. Chick Corea Elektric Band - CTA
+115. Chick Corea Elektric Band - Blue Miles
+116. Al Di Meola - Mediterranean Sundance
+117. Al Di Meola - Race with Devil on Spanish Highway
+118. Al Di Meola - Elegant Gypsy Suite
+119. Al Di Meola - Flight Over Rio
+120. Al Di Meola - Señor Mouse
+121. Al Di Meola - Land of the Midnight Sun
+122. Al Di Meola - Egyptian Danza
+123. Al Di Meola - Splendido Sundance
+124. Al Di Meola - Casino
+125. Al Di Meola - Midnight Tango
+126. Allan Holdsworth - Metal Fatigue
+127. Allan Holdsworth - City Nights
+128. Allan Holdsworth - Devil Take the Hindmost
+129. Allan Holdsworth - Fred
+130. Allan Holdsworth - Letters of Marque
+131. The Aristocrats - Bad Asteroid
+132. The Aristocrats - Culture Clash
+133. The Aristocrats - Get It Like That
+134. The Aristocrats - Flatlands
+135. The Aristocrats - Sweaty Knockers
+136. Cory Henry & The Funk Apostles - Trade It All
+137. Cory Henry & The Funk Apostles - Send Me a Sign
+138. Cory Henry - Heart at Midnight
+139. Cory Henry - In the Water
+140. Cory Henry - Happy Days
+141. Marcus Miller - Run for Cover
+142. Marcus Miller - Blast
+143. Marcus Miller - Panther
+144. Marcus Miller - Detroit
+145. Marcus Miller - Hylife
+146. Miles Davis (Electric) - Bitches Brew
+147. Miles Davis (Electric) - Spanish Key
+148. Miles Davis (Electric) - Pharoah's Dance
+149. Miles Davis (Electric) - Miles Runs the Voodoo Down
+150. Miles Davis (Electric) - Right Off
